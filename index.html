@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -43,8 +42,12 @@
       margin-bottom: 20px;
       border-radius: 8px;
     }
-    h2 { color: #183153; }
-    h3 { color: #24466b; }
+    h2 {
+      color: #183153;
+    }
+    h3 {
+      color: #24466b;
+    }
     footer {
       text-align: center;
       padding: 20px;
@@ -52,6 +55,7 @@
     }
   </style>
 </head>
+
 <body>
   <header>
     <h1>Haley's Computer Science ePortfolio</h1>
@@ -61,6 +65,7 @@
   <nav>
     <a href="#about">About Me</a>
     <a href="#skills">Skills</a>
+    <a href="professional-self-assessment.html">Professional Self-Assessment</a>
     <a href="#code-review">Code Review</a>
     <a href="#projects">Projects</a>
     <a href="#goals">Career Goals</a>
@@ -88,32 +93,34 @@
         <li>Version control with Git and GitHub</li>
       </ul>
     </section>
-    
-<section>
-    <h2>Professional Self-Assessment</h2>
-    <p>
-        Read my professional self-assessment, which
-        reflects on my growth throughout the Computer
-        Science program, my technical skills, and
-        my professional goals.
-    </p>
-    <p>
+
+    <section id="self-assessment">
+      <h2>Professional Self-Assessment</h2>
+      <p>
+        Read my professional self-assessment, which reflects on my growth
+        throughout the Computer Science program, my technical skills,
+        and my professional goals.
+      </p>
+      <p>
         <a href="professional-self-assessment.html">
-            Read My Professional Self-Assessment
+          Read My Professional Self-Assessment
         </a>
-    </p>
-</section>
+      </p>
+    </section>
 
     <section id="code-review">
       <h2>Professional Code Review</h2>
       <p>
         This code review introduces the software artifact I selected for
         enhancement in my Computer Science capstone. It discusses the
-        application's existing functionality, identifies areas for
-        improvement, and explains the enhancements I planned to complete.
+        application's original functionality, identifies areas for
+        improvement, and explains the enhancements I implemented
+        as part of my capstone project.
       </p>
       <p>
-        <a href="https://youtu.be/hhoPgH6reRk" target="_blank" rel="noopener noreferrer">
+        <a href="https://youtu.be/hhoPgH6reRk"
+           target="_blank"
+           rel="noopener noreferrer">
           Watch my Professional Code Review on YouTube
         </a>
       </p>
@@ -135,55 +142,62 @@
         to verify that authenticated users could perform administrative
         actions while unauthorized requests were rejected.
       </p>
-    
+
       <p>
-        <a href="https://github.com/Haleyfreex/Haleyfreex.github.io/blob/main/CS-499%20Milestone%20Two%20Narrative.docx" target="_blank" rel="noopener noreferrer">
+        <a href="https://github.com/Haleyfreex/Haleyfreex.github.io/blob/main/CS-499%20Milestone%20Two%20Narrative.docx"
+           target="_blank"
+           rel="noopener noreferrer">
           View Software Design and Engineering Narrative
         </a>
       </p>
-      
+
       <p>
-        <a href="https://github.com/Haleyfreex/Haleyfreex.github.io/blob/main/CS499_Milestone_Two_Enhanced_Travlr_Getaways.zip" target="_blank" rel="noopener noreferrer">
+        <a href="https://github.com/Haleyfreex/Haleyfreex.github.io/blob/main/CS499_Milestone_Two_Enhanced_Travlr_Getaways.zip"
+           target="_blank"
+           rel="noopener noreferrer">
           Download Enhanced Travlr Getaways Source Code (ZIP)
         </a>
       </p>
 
       <h3>Algorithms and Data Structures</h3>
-<p>
-  <strong>CS 300 Course Planner:</strong> For my CS 499 capstone,
-  I enhanced the C++ Course Planner application to improve data
-  validation, reliability, and efficiency. The updated program
-  uses an unordered map to store and retrieve course information
-  and a vector to organize course numbers for sorted display.
-</p>
+      <p>
+        <strong>CS 300 Course Planner:</strong> For my CS 499 capstone,
+        I enhanced the C++ Course Planner application to improve data
+        validation, reliability, and efficiency. The updated program
+        uses an unordered map to store and retrieve course information
+        and a vector to organize course numbers for sorted display.
+      </p>
 
-<p>
-  I added validation to handle duplicate courses, invalid
-  prerequisites, self-prerequisites, and missing course references.
-  I also improved file loading so that an unsuccessful load does
-  not replace previously loaded valid data. Testing included
-  normal operations, invalid input, and a larger course catalog
-  to evaluate the program's behavior and performance.
-</p>
+      <p>
+        I added validation to handle duplicate courses, invalid
+        prerequisites, self-prerequisites, and missing course references.
+        I also improved file loading so that an unsuccessful load does
+        not replace previously loaded valid data. Testing included
+        normal operations, invalid input, and a larger course catalog
+        to evaluate the program's behavior and performance.
+      </p>
 
-<p>
-  <a href="https://github.com/Haleyfreex/Haleyfreex.github.io/blob/main/CS-300%20Enhanced.zip">
-    Download Enhanced CS-300 Course Planner
-  </a>
-</p>
+      <p>
+        <a href="https://github.com/Haleyfreex/Haleyfreex.github.io/blob/main/CS-300%20Enhanced.zip">
+          Download Enhanced CS-300 Course Planner
+        </a>
+      </p>
 
-<p>
-  <a href="https://github.com/Haleyfreex/Haleyfreex.github.io/blob/main/CS-499%20Milestone%20Three%20Narrative.docx">
-    View Algorithms and Data Structures Enhancement Narrative
-  </a>
-</p>
+      <p>
+        <a href="https://github.com/Haleyfreex/Haleyfreex.github.io/blob/main/CS-499%20Milestone%20Three%20Narrative.docx">
+          View Algorithms and Data Structures Enhancement Narrative
+        </a>
+      </p>
 
       <h3>Databases</h3>
       <p>
         <strong>Travlr Getaways Database:</strong> A MongoDB database
         supporting the application's trip information.
-        Planned enhancements include data validation, reliable database
-        operations, and query performance improvements.
+        For my CS 499 capstone, I improved data integrity and
+        reliability by strengthening database operations and adding
+        a unique index to prevent duplicate trip codes. I also tested
+        trip creation and editing to verify that the application
+        handled database updates correctly.
       </p>
     </section>
 
