@@ -47,6 +47,7 @@ Live integration testing verified trip creation and retrieval, pagination, dupli
 The same Travlr Getaways application is featured in the Software Design and Engineering section. This section focuses specifically on the additional database work completed for Milestone Four.
 
 - [Read Database Enhancement Narrative](./database-enhancement.html)
+- [Download Database Enhancement Narrative (Word)](./CS-499%20Milestone%20Four%20Narrative.docx)
 - [Download Milestone Four Database Enhancement Source Files (ZIP)](./CS499_Milestone_Four_Database_Enhancement_Files.zip)
 - [Download the Previously Enhanced Travlr Getaways Project (ZIP)](./CS499_Milestone_Two_Enhanced_Travlr_Getaways.zip)
 
