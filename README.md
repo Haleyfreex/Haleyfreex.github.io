@@ -2,6 +2,12 @@
 
 Hello! I am a Computer Science student at Southern New Hampshire University (SNHU). This ePortfolio showcases my programming experience, technical skills, and professional growth throughout the Computer Science program.
 
+## Professional Self-Assessment
+
+My professional self-assessment reflects on my growth throughout the Computer Science program, the skills I developed, and my professional goals. It also explains how my ePortfolio demonstrates the CS 499 course outcomes.
+
+[Read My Professional Self-Assessment](https://haleyfreex.github.io/professional-self-assessment.html)
+
 ## About Me
 
 Throughout my coursework, I have developed skills in software development, algorithms and data structures, database management, and application security. I enjoy solving technical problems, learning new technologies, and improving existing applications.
@@ -56,12 +62,6 @@ The same Travlr Getaways application is featured in the Software Design and Engi
 My code review video demonstrates my ability to analyze existing software, identify opportunities for improvement, and explain my enhancement plans.
 
 [Watch My Code Review Video](https://youtu.be/hhoPgH6reRk)
-
-## Professional Self-Assessment
-
-My professional self-assessment reflects on my growth throughout the Computer Science program, the skills I developed, and my professional goals. It also explains how my ePortfolio demonstrates the CS 499 course outcomes.
-
-[Read My Professional Self-Assessment](https://haleyfreex.github.io/professional-self-assessment.html)
 
 ## Professional Goals
 
