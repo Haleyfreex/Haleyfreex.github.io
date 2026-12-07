@@ -24,6 +24,9 @@ Travlr Getaways is a full-stack travel application developed as part of my CS 46
 
 For my CS 499 enhancement, I improved the existing application and demonstrated my ability to work with full-stack architecture, application functionality, and software maintainability.
 
+- [View Software Design and Engineering Narrative](./CS-499%20Milestone%20Two%20Narrative.docx)
+- [Download Enhanced Travlr Getaways Project (ZIP)](./CS499_Milestone_Two_Enhanced_Travlr_Getaways.zip)
+
 ### 2. Algorithms and Data Structures — CS 300 Course Planner
 
 The Course Planner is a C++ application that organizes and displays course information.
@@ -32,14 +35,20 @@ For my CS 499 enhancement, I improved the application by using an unordered map 
 
 These improvements demonstrate my understanding of data structures, efficient data retrieval, and reliable program design.
 
+- [Download Enhanced CS-300 Course Planner](./CS-300%20Enhanced.zip)
+- [View Algorithms and Data Structures Narrative](./CS-499%20Milestone%20Three%20Narrative.docx)
+
 ### 3. Database Development — Travlr Getaways (CS 499 Milestone Four)
 
-My database enhancement builds upon the Travlr Getaways application and demonstrates my experience working with MongoDB and persistent application data. I strengthened data integrity by creating a unique index on trip codes to prevent duplicate records. I also tested database operations through the application, including adding and updating trip information, to verify that changes were stored and returned correctly.
+My database enhancement builds upon the Travlr Getaways application and demonstrates my experience working with MongoDB and persistent application data. I strengthened the Mongoose trip schema with required-field rules, trimmed strings, length limits, date validation, timestamps, and a unique trip-code constraint. I also added per-person price validation, bounded pagination, more reliable database connection management, and improved the seed script.
 
-This enhancement demonstrates my ability to connect database design and implementation with the needs of a full-stack application. The same enhanced Travlr Getaways project is also featured in the Software Design and Engineering section; this section focuses specifically on its database work.
+Live integration testing verified trip creation and retrieval, pagination, duplicate-code rejection, invalid-price rejection, update behavior, and not-found handling. The final database index inspection confirmed that the trip-code index was unique and that the four original trip records remained.
 
-- [Download Enhanced Travlr Getaways Source Code (ZIP)](./CS499_Milestone_Two_Enhanced_Travlr_Getaways.zip)
-- [View Database Enhancement Narrative (Milestone Four)](./CS-499%20Milestone%20Four%20Narrative.docx)
+The same Travlr Getaways application is featured in the Software Design and Engineering section. This section focuses specifically on the additional database work completed for Milestone Four.
+
+- [Read Database Enhancement Narrative](./database-enhancement.html)
+- [Download Milestone Four Database Enhancement Source Files (ZIP)](./CS499_Milestone_Four_Database_Enhancement_Files.zip)
+- [Download the Previously Enhanced Travlr Getaways Project (ZIP)](./CS499_Milestone_Two_Enhanced_Travlr_Getaways.zip)
 
 ## Professional Code Review
 
