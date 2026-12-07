@@ -32,13 +32,14 @@ For my CS 499 enhancement, I improved the application by using an unordered map 
 
 These improvements demonstrate my understanding of data structures, efficient data retrieval, and reliable program design.
 
-### 3. Database Development — Travlr Getaways
+### 3. Database Development — Travlr Getaways (CS 499 Milestone Four)
 
-My database enhancement builds upon the Travlr Getaways application and demonstrates my experience working with MongoDB and persistent application data.
+My database enhancement builds upon the Travlr Getaways application and demonstrates my experience working with MongoDB and persistent application data. I strengthened data integrity by creating a unique index on trip codes to prevent duplicate records. I also tested database operations through the application, including adding and updating trip information, to verify that changes were stored and returned correctly.
 
-I improved database functionality and data integrity, including implementing a unique index to prevent duplicate trip codes. I also tested database operations through the application to verify that trip information could be added and updated.
+This enhancement demonstrates my ability to connect database design and implementation with the needs of a full-stack application. The same enhanced Travlr Getaways project is also featured in the Software Design and Engineering section; this section focuses specifically on its database work.
 
-This enhancement demonstrates my ability to connect database design and implementation with the needs of a full-stack application.
+- [Download Enhanced Travlr Getaways Source Code (ZIP)](./CS499_Milestone_Two_Enhanced_Travlr_Getaways.zip)
+- [View Database Enhancement Narrative (Milestone Four)](./CS-499%20Milestone%20Four%20Narrative.docx)
 
 ## Professional Code Review
 
